@@ -7,7 +7,7 @@
 <meta name="description" content="Pokémon card singles in Ireland, 5% under Cardmarket. Near Mint 30th Celebration, Delta Reign and Pitch Black, plus sealed and graded. Posted from Cork.">
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://born2pwntcg.store/">
-<meta name="theme-color" content="#1440b8">
+<meta name="theme-color" content="#060a1c">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="bOrN2pwn's TCG Store">
 <meta property="og:title" content="Pokémon Card Singles Ireland | bOrN2pwn's TCG Store">
@@ -68,21 +68,45 @@
 </script>
 <link rel="preconnect" href="https://script.google.com">
 <link rel="preconnect" href="https://script.googleusercontent.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito+Sans:wght@400;700&display=swap">
 <style>
 html,body{margin:0}
-body{background:#1440b8;color:#fff;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+body{background:#060a1c;color:#fff;font:16px/1.5 'Nunito Sans',system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
 #seo{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-#b2p-load{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center;padding:24px;box-sizing:border-box}
-#b2p-load b{font:900 clamp(26px,6vw,40px)/1.1 "Arial Black",Impact,sans-serif;letter-spacing:.5px}
-#b2p-load b i{font-style:normal;color:#ffd21a}
-#b2p-spin{width:44px;height:44px;border:5px solid rgba(255,255,255,.25);border-top-color:#ffd21a;border-radius:50%;animation:b2ps .8s linear infinite}
-@keyframes b2ps{to{transform:rotate(360deg)}}
-#b2p-load button{font:inherit;font-weight:700;background:#ffd21a;color:#0d1020;border:0;border-radius:10px;padding:12px 20px;cursor:pointer}
-@media (prefers-reduced-motion:reduce){#b2p-spin{animation-duration:2.5s}}
+#b2p-load{position:relative;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;text-align:center;padding:18px 16px 40px;box-sizing:border-box;overflow:hidden}
+#b2p-load::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(60% 45% at 15% 10%,rgba(20,64,184,.55),transparent 70%),radial-gradient(50% 40% at 90% 30%,rgba(255,210,26,.14),transparent 70%),radial-gradient(70% 50% at 50% 100%,rgba(20,64,184,.45),transparent 70%)}
+.bl-logo{position:relative;width:min(300px,70vw);aspect-ratio:3/2;display:flex;align-items:center;justify-content:center}
+.bl-logo::before{content:"";position:absolute;inset:12% 8%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,210,26,.5),rgba(20,64,184,.35) 60%,transparent);filter:blur(18px);animation:blglow 4s ease-in-out infinite alternate}
+.bl-logo img{position:relative;width:100%;height:auto;display:block;animation:blfloat 5s ease-in-out infinite}
+.bl-word{position:relative;font:400 clamp(38px,11vw,60px)/.95 'Lilita One',Impact,sans-serif;color:#ffd21a;text-shadow:0 3px 0 #0a2373,0 0 24px rgba(255,210,26,.35);animation:blfloat 5s ease-in-out infinite}
+.bl-word span{display:block;color:#fff;font-size:.62em;letter-spacing:.06em;margin-top:6px}
+.bl-pill{margin-top:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:4px 14px;border-radius:99px;font-size:14px;font-weight:700;display:inline-flex;align-items:center;gap:8px}
+.bl-pill::before{content:"";width:8px;height:8px;border-radius:50%;background:#ffd21a;box-shadow:0 0 0 0 rgba(255,210,26,.6);animation:blping 1.4s ease-out infinite}
+.bl-cards{display:flex;gap:clamp(10px,3vw,18px);margin-top:clamp(36px,8vh,64px);}
+.bl-card{width:clamp(70px,20vw,110px);aspect-ratio:63/88;border-radius:9px;background:linear-gradient(145deg,#1440b8,#0a2373);border:3px solid #ffd21a;box-shadow:0 10px 24px rgba(0,0,0,.45);position:relative;overflow:hidden;animation:blbob 1.8s ease-in-out infinite}
+.bl-card::before{content:"B2P";position:absolute;left:50%;top:50%;width:52%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:#ffd21a;color:#0a2373;display:flex;align-items:center;justify-content:center;font:400 clamp(15px,4.4vw,24px)/1 'Lilita One',Impact,sans-serif;box-shadow:0 0 0 3px #0a2373,0 0 18px rgba(255,210,26,.45)}
+.bl-card::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-120%);animation:blshine 2.4s ease-in-out infinite}
+.bl-card:nth-child(2),.bl-card:nth-child(2)::after{animation-delay:.2s}
+.bl-card:nth-child(3),.bl-card:nth-child(3)::after{animation-delay:.4s}
+#b2p-msg{margin:26px 0 0;font-weight:700;color:#e9eefc;min-height:1.5em;transition:opacity .3s}
+#b2p-load button{margin-top:6px;font:inherit;font-weight:700;background:#ffd21a;color:#0d1020;border:0;border-radius:10px;padding:12px 22px;cursor:pointer;min-height:44px}
+@keyframes blfloat{50%{transform:translateY(-6px) rotate(-.6deg)}}
+@keyframes blglow{to{opacity:.55;transform:scale(1.08)}}
+@keyframes blping{70%{box-shadow:0 0 0 8px rgba(255,210,26,0)}100%{box-shadow:0 0 0 0 rgba(255,210,26,0)}}
+@keyframes blbob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-14px) rotate(3deg)}}
+@keyframes blshine{0%,40%{transform:translateX(-120%)}70%,100%{transform:translateX(120%)}}
+@media (prefers-reduced-motion:reduce){.bl-logo::before,.bl-logo img,.bl-word,.bl-pill::before,.bl-card,.bl-card::after{animation:none}}
 </style>
 </head>
 <body>
-<div id="b2p-load" role="status" aria-live="polite"><b>bOrN2pwn's <i>TCG Store</i></b><div id="b2p-spin"></div><p id="b2p-msg">Loading cards…</p></div>
+<div id="b2p-load" role="status" aria-live="polite">
+<div class="bl-logo" id="bl-logo"><div class="bl-word">bOrN2pwn's<span>TCG STORE</span></div></div>
+<div class="bl-pill">Opening the Shop</div>
+<div class="bl-cards" aria-hidden="true"><div class="bl-card"></div><div class="bl-card"></div><div class="bl-card"></div></div>
+<p id="b2p-msg">Shuffling the binder…</p>
+</div>
 <div id="seo">
 <h1>bOrN2pwn's TCG Store: Pokémon card singles in Ireland</h1>
 <p>A small Irish shop run by a Pokémon collector in Cork. Singles from 30th Celebration, Delta Reign and Pitch Black, plus sealed product, graded cards and Mystery Bundles.</p>
@@ -113,11 +137,14 @@ function runner(ok,fail){return new Proxy({},{get:function(_,k){
 }})}
 window.google={script:{run:runner()}};
 var cached=null;try{cached=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){}
+(function(){var m=cached&&cached.html&&cached.html.match(/<img id="logo" src="([^"]+)"/),L=document.getElementById('bl-logo');if(m&&L)L.innerHTML='<img alt="bOrN2pwn’s TCG Store" src="'+m[1]+'">'})();
+var MSGS=['Shuffling the binder…','Sleeving the holos…','Checking today’s prices…','Counting the stock…'],mi=0,mt=setInterval(function(){var m=document.getElementById('b2p-msg');if(!m){clearInterval(mt);return}m.style.opacity=0;setTimeout(function(){mi=(mi+1)%MSGS.length;m.textContent=MSGS[mi];m.style.opacity=1},300)},1600);
 var q=new URLSearchParams(location.search),base=API+'?api=page';
 ['v','t','test'].forEach(function(k){var x=q.get(k);if(x)base+='&'+k+'='+encodeURIComponent(x)});
 function failed(){
-  var m=document.getElementById('b2p-msg'),s=document.getElementById('b2p-spin');if(s)s.hidden=true;
-  if(m)m.innerHTML='The shop couldn’t load just now.<br><br><button onclick="location.reload()">Try Again</button>';
+  clearInterval(mt);var m=document.getElementById('b2p-msg'),c=document.querySelector('.bl-cards'),p=document.querySelector('.bl-pill');
+  if(c)c.style.display='none';if(p)p.textContent='Shop Unavailable';
+  if(m){m.style.opacity=1;m.innerHTML='The shop couldn’t load just now.<br><br><button onclick="location.reload()">Try Again</button>'}
 }
 function get(h){return fetch(base+(h?'&h='+encodeURIComponent(h):'')).then(function(r){if(!r.ok)throw 0;return r.json()})}
 get(cached&&cached.h).then(function(d){
@@ -126,7 +153,7 @@ get(cached&&cached.h).then(function(d){
   return get('').then(function(d2){return mount(d2.html,d2.boot)});
 }).catch(failed);
 function mount(html,boot){
-  window.BOOT=boot;
+  clearInterval(mt);window.BOOT=boot;
   var doc=new DOMParser().parseFromString(html,'text/html');
   doc.head.querySelectorAll('style,link[rel=stylesheet],link[rel=preconnect]').forEach(function(n){document.head.appendChild(document.importNode(n,true))});
   var seo=document.getElementById('seo'),scripts=[];
