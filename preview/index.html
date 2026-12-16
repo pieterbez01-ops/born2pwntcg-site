@@ -84,9 +84,12 @@ body{background:#060a1c;color:#fff;font:16px/1.5 'Nunito Sans',system-ui,-apple-
 .bl-word span{display:block;color:#fff;font-size:.62em;letter-spacing:.06em;margin-top:6px}
 .bl-pill{margin-top:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:4px 14px;border-radius:99px;font-size:14px;font-weight:700;display:inline-flex;align-items:center;gap:8px}
 .bl-pill::before{content:"";width:8px;height:8px;border-radius:50%;background:#ffd21a;box-shadow:0 0 0 0 rgba(255,210,26,.6);animation:blping 1.4s ease-out infinite}
-.bl-cards{display:flex;gap:clamp(10px,3vw,18px);margin-top:clamp(36px,8vh,64px);}
-.bl-card{width:clamp(70px,20vw,110px);aspect-ratio:63/88;border-radius:9px;background:linear-gradient(145deg,#1440b8,#0a2373);border:3px solid #ffd21a;box-shadow:0 10px 24px rgba(0,0,0,.45);position:relative;overflow:hidden;animation:blbob 1.8s ease-in-out infinite}
-.bl-card::before{content:"B2P";position:absolute;left:50%;top:50%;width:52%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:#ffd21a;color:#0a2373;display:flex;align-items:center;justify-content:center;font:400 clamp(15px,4.4vw,24px)/1 'Lilita One',Impact,sans-serif;box-shadow:0 0 0 3px #0a2373,0 0 18px rgba(255,210,26,.45)}
+.bl-cards{display:flex;gap:clamp(8px,2.5vw,18px);margin-top:clamp(36px,8vh,64px);}
+.bl-card{width:clamp(92px,27vw,140px);aspect-ratio:63/88;border-radius:9px;position:relative;overflow:hidden;background:#ffd21a;padding:5%;box-sizing:border-box;box-shadow:0 12px 26px rgba(0,0,0,.5);animation:blbob 1.8s ease-in-out infinite}
+.bl-back{position:absolute;inset:6%;border-radius:6px;overflow:hidden;background:radial-gradient(circle at 50% 46%,#3d7dff 0,#1d55e0 22%,#1440b8 45%,#0a2373 78%,#06144a 100%);box-shadow:inset 0 0 0 2px #0a2373,inset 0 0 18px rgba(0,0,0,.45)}
+.bl-back::before{content:"";position:absolute;inset:-30%;background:repeating-conic-gradient(from 0deg at 50% 50%,rgba(255,255,255,.10) 0 6deg,transparent 6deg 18deg);animation:blspin 14s linear infinite}
+.bl-back::after{content:"";position:absolute;inset:6% -3%;background:url(/logo.png) center/contain no-repeat;filter:drop-shadow(0 3px 4px rgba(0,0,0,.55))}
+.bl-back i{position:absolute;left:50%;bottom:6%;transform:translateX(-50%);width:34%;height:3px;border-radius:2px;background:#ffd21a;opacity:.8}
 .bl-card::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-120%);animation:blshine 2.4s ease-in-out infinite}
 .bl-card:nth-child(2),.bl-card:nth-child(2)::after{animation-delay:.2s}
 .bl-card:nth-child(3),.bl-card:nth-child(3)::after{animation-delay:.4s}
@@ -96,15 +99,16 @@ body{background:#060a1c;color:#fff;font:16px/1.5 'Nunito Sans',system-ui,-apple-
 @keyframes blglow{to{opacity:.55;transform:scale(1.08)}}
 @keyframes blping{70%{box-shadow:0 0 0 8px rgba(255,210,26,0)}100%{box-shadow:0 0 0 0 rgba(255,210,26,0)}}
 @keyframes blbob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-14px) rotate(3deg)}}
+@keyframes blspin{to{transform:rotate(360deg)}}
 @keyframes blshine{0%,40%{transform:translateX(-120%)}70%,100%{transform:translateX(120%)}}
-@media (prefers-reduced-motion:reduce){.bl-logo::before,.bl-logo img,.bl-word,.bl-pill::before,.bl-card,.bl-card::after{animation:none}}
+@media (prefers-reduced-motion:reduce){.bl-logo::before,.bl-logo img,.bl-word,.bl-pill::before,.bl-card,.bl-card::after,.bl-back::before{animation:none}}
 </style>
 </head>
 <body>
 <div id="b2p-load" role="status" aria-live="polite">
-<div class="bl-logo" id="bl-logo"><div class="bl-word">bOrN2pwn's<span>TCG STORE</span></div></div>
+<div class="bl-logo" id="bl-logo"><img alt="bOrN2pwn's TCG Store" src="/logo.png" width="720" height="480" fetchpriority="high"></div>
 <div class="bl-pill">Opening the Shop</div>
-<div class="bl-cards" aria-hidden="true"><div class="bl-card"></div><div class="bl-card"></div><div class="bl-card"></div></div>
+<div class="bl-cards" aria-hidden="true"><div class="bl-card"><div class="bl-back"><i></i></div></div><div class="bl-card"><div class="bl-back"><i></i></div></div><div class="bl-card"><div class="bl-back"><i></i></div></div></div>
 <p id="b2p-msg">Shuffling the binder…</p>
 </div>
 <div id="seo">
