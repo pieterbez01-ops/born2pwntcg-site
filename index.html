@@ -6,7 +6,7 @@
 <title>Pokémon Card Singles Ireland | bOrN2pwn's TCG Store</title>
 <meta name="description" content="Pokémon card singles in Ireland, 5% under Cardmarket. Near Mint 30th Celebration, Delta Reign and Pitch Black, plus sealed and graded. Posted from Cork.">
 <link rel="canonical" href="https://born2pwntcg.store/">
-<meta name="theme-color" content="#0a0f2c">
+<meta name="theme-color" content="#060a1c">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="bOrN2pwn's TCG Store">
 <meta property="og:title" content="Pokémon Card Singles Ireland | bOrN2pwn's TCG Store">
@@ -65,13 +65,51 @@
  }
 }
 </script>
+<link rel="preconnect" href="https://script.google.com">
+<link rel="preconnect" href="https://script.googleusercontent.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito+Sans:wght@400;700&display=swap">
 <style>
-html,body{margin:0;height:100%;overflow:hidden;background:#0a0f2c;color:#e8ecff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+html,body{margin:0}
+body{background:#060a1c;color:#fff;font:16px/1.5 'Nunito Sans',system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
 #seo{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-#shop{display:block;width:100%;height:100vh;height:100dvh;border:0}
+#b2p-load{position:relative;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;text-align:center;padding:18px 16px 40px;box-sizing:border-box;overflow:hidden}
+#b2p-load::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(60% 45% at 15% 10%,rgba(20,64,184,.55),transparent 70%),radial-gradient(50% 40% at 90% 30%,rgba(255,210,26,.14),transparent 70%),radial-gradient(70% 50% at 50% 100%,rgba(20,64,184,.45),transparent 70%)}
+.bl-logo{position:relative;width:min(300px,70vw);aspect-ratio:3/2;display:flex;align-items:center;justify-content:center}
+.bl-logo::before{content:"";position:absolute;inset:12% 8%;border-radius:50%;background:radial-gradient(closest-side,rgba(255,210,26,.5),rgba(20,64,184,.35) 60%,transparent);filter:blur(18px);animation:blglow 4s ease-in-out infinite alternate}
+.bl-logo img{position:relative;width:100%;height:auto;display:block;animation:blfloat 5s ease-in-out infinite}
+.bl-word{position:relative;font:400 clamp(38px,11vw,60px)/.95 'Lilita One',Impact,sans-serif;color:#ffd21a;text-shadow:0 3px 0 #0a2373,0 0 24px rgba(255,210,26,.35);animation:blfloat 5s ease-in-out infinite}
+.bl-word span{display:block;color:#fff;font-size:.62em;letter-spacing:.06em;margin-top:6px}
+.bl-pill{margin-top:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:4px 14px;border-radius:99px;font-size:14px;font-weight:700;display:inline-flex;align-items:center;gap:8px}
+.bl-pill::before{content:"";width:8px;height:8px;border-radius:50%;background:#ffd21a;box-shadow:0 0 0 0 rgba(255,210,26,.6);animation:blping 1.4s ease-out infinite}
+.bl-cards{display:flex;gap:clamp(8px,2.5vw,18px);margin-top:clamp(36px,8vh,64px);}
+.bl-card{width:clamp(92px,27vw,140px);aspect-ratio:63/88;border-radius:9px;position:relative;overflow:hidden;background:#ffd21a;padding:5%;box-sizing:border-box;box-shadow:0 12px 26px rgba(0,0,0,.5);animation:blbob 1.8s ease-in-out infinite}
+.bl-back{position:absolute;inset:6%;border-radius:6px;overflow:hidden;background:radial-gradient(circle at 50% 46%,#3d7dff 0,#1d55e0 22%,#1440b8 45%,#0a2373 78%,#06144a 100%);box-shadow:inset 0 0 0 2px #0a2373,inset 0 0 18px rgba(0,0,0,.45)}
+.bl-back::before{content:"";position:absolute;inset:-30%;background:repeating-conic-gradient(from 0deg at 50% 50%,rgba(255,255,255,.10) 0 6deg,transparent 6deg 18deg);animation:blspin 14s linear infinite}
+.bl-back::after{content:"";position:absolute;inset:6% -3%;background:url(/logo.png) center/contain no-repeat;filter:drop-shadow(0 3px 4px rgba(0,0,0,.55))}
+.bl-back i{position:absolute;left:50%;bottom:6%;transform:translateX(-50%);width:34%;height:3px;border-radius:2px;background:#ffd21a;opacity:.8}
+.bl-card::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-120%);animation:blshine 2.4s ease-in-out infinite}
+.bl-card:nth-child(2),.bl-card:nth-child(2)::after{animation-delay:.2s}
+.bl-card:nth-child(3),.bl-card:nth-child(3)::after{animation-delay:.4s}
+#b2p-msg{margin:26px 0 0;font-weight:700;color:#e9eefc;min-height:1.5em;transition:opacity .3s}
+#b2p-load button{margin-top:6px;font:inherit;font-weight:700;background:#ffd21a;color:#0d1020;border:0;border-radius:10px;padding:12px 22px;cursor:pointer;min-height:44px}
+@keyframes blfloat{50%{transform:translateY(-6px) rotate(-.6deg)}}
+@keyframes blglow{to{opacity:.55;transform:scale(1.08)}}
+@keyframes blping{70%{box-shadow:0 0 0 8px rgba(255,210,26,0)}100%{box-shadow:0 0 0 0 rgba(255,210,26,0)}}
+@keyframes blbob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-14px) rotate(3deg)}}
+@keyframes blspin{to{transform:rotate(360deg)}}
+@keyframes blshine{0%,40%{transform:translateX(-120%)}70%,100%{transform:translateX(120%)}}
+@media (prefers-reduced-motion:reduce){.bl-logo::before,.bl-logo img,.bl-word,.bl-pill::before,.bl-card,.bl-card::after,.bl-back::before{animation:none}}
 </style>
 </head>
 <body>
+<div id="b2p-load" role="status" aria-live="polite">
+<div class="bl-logo" id="bl-logo"><img alt="bOrN2pwn's TCG Store" src="/logo.png" width="720" height="480" fetchpriority="high"></div>
+<div class="bl-pill">Opening the Shop</div>
+<div class="bl-cards" aria-hidden="true"><div class="bl-card"><div class="bl-back"><i></i></div></div><div class="bl-card"><div class="bl-back"><i></i></div></div><div class="bl-card"><div class="bl-back"><i></i></div></div></div>
+<p id="b2p-msg">Shuffling the binder…</p>
+</div>
 <div id="seo">
 <h1>bOrN2pwn's TCG Store: Pokémon card singles in Ireland</h1>
 <p>A small Irish shop run by a Pokémon collector in Cork. Singles from 30th Celebration, Delta Reign and Pitch Black, plus sealed product, graded cards and Mystery Bundles.</p>
@@ -84,10 +122,57 @@ html,body{margin:0;height:100%;overflow:hidden;background:#0a0f2c;color:#e8ecff;
 <h2>Returns</h2>
 <p>All sales are final, so check the card, its condition and your basket before you pay.</p>
 </div>
-<iframe id="shop" title="bOrN2pwn's TCG Store" src="https://script.google.com/macros/s/AKfycbyong4qPDDQKGx3lTSkbxKjNz1KJwBNgOuKGwSzvZnjeY_enCBouX7sDjIuwzlq7b-z/exec" allow="clipboard-write"></iframe>
 <script>
-// Pass links like vouch links through to the shop.
-(function(){var q=location.search;if(q){var f=document.getElementById('shop');f.src=f.src+q;}})();
+(function(){
+var API='https://script.google.com/macros/s/AKfycbwlfV_XXRtJZDn0ehnk9xEEj_qVklA3GGWKx-VjeDqCJxkyVuzKyZsLgc8G2lfxqvB-/exec',KEY='b2p-page';
+// google.script.run replacement: same calls as before, sent to Google in the background.
+function call(fn,args,ok,fail){
+  fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({fn:fn,args:args})})
+    .then(function(r){return r.json()})
+    .then(function(j){if(j&&j.ok){if(ok)ok(j.r)}else if(fail)fail(new Error(j&&j.err||'Failed'))})
+    .catch(function(e){if(fail)fail(e)});
+}
+function runner(ok,fail){return new Proxy({},{get:function(_,k){
+  if(k==='withSuccessHandler')return function(f){return runner(f,fail)};
+  if(k==='withFailureHandler')return function(f){return runner(ok,f)};
+  if(k==='withUserObject')return function(){return runner(ok,fail)};
+  return function(){call(k,Array.prototype.slice.call(arguments),ok,fail)};
+}})}
+window.google={script:{run:runner()}};
+var cached=null;try{cached=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){}
+(function(){var m=cached&&cached.html&&cached.html.match(/<img id="logo" src="([^"]+)"/),L=document.getElementById('bl-logo');if(m&&L)L.innerHTML='<img alt="bOrN2pwn’s TCG Store" src="'+m[1]+'">'})();
+var MSGS=['Shuffling the binder…','Sleeving the holos…','Checking today’s prices…','Counting the stock…'],mi=0,mt=setInterval(function(){var m=document.getElementById('b2p-msg');if(!m){clearInterval(mt);return}m.style.opacity=0;setTimeout(function(){mi=(mi+1)%MSGS.length;m.textContent=MSGS[mi];m.style.opacity=1},300)},1600);
+var q=new URLSearchParams(location.search),base=API+'?api=page';
+['v','t','test'].forEach(function(k){var x=q.get(k);if(x)base+='&'+k+'='+encodeURIComponent(x)});
+function failed(){
+  clearInterval(mt);var m=document.getElementById('b2p-msg'),c=document.querySelector('.bl-cards'),p=document.querySelector('.bl-pill');
+  if(c)c.style.display='none';if(p)p.textContent='Shop Unavailable';
+  if(m){m.style.opacity=1;m.innerHTML='The shop couldn’t load just now.<br><br><button onclick="location.reload()">Try Again</button>'}
+}
+function get(h){return fetch(base+(h?'&h='+encodeURIComponent(h):'')).then(function(r){if(!r.ok)throw 0;return r.json()})}
+get(cached&&cached.h).then(function(d){
+  if(d.html){try{localStorage.setItem(KEY,JSON.stringify({h:d.h,html:d.html}))}catch(e){}return mount(d.html,d.boot)}
+  if(cached&&cached.h===d.h)return mount(cached.html,d.boot);
+  return get('').then(function(d2){return mount(d2.html,d2.boot)});
+}).catch(failed);
+function mount(html,boot){
+  clearInterval(mt);window.BOOT=boot;
+  var doc=new DOMParser().parseFromString(html,'text/html');
+  doc.head.querySelectorAll('style,link[rel=stylesheet],link[rel=preconnect]').forEach(function(n){document.head.appendChild(document.importNode(n,true))});
+  var seo=document.getElementById('seo'),scripts=[];
+  doc.body.querySelectorAll('script').forEach(function(s){scripts.push(s);s.parentNode.removeChild(s)});
+  Array.prototype.forEach.call(doc.body.attributes,function(a){document.body.setAttribute(a.name,a.value)});
+  document.body.innerHTML=doc.body.innerHTML;
+  if(seo)document.body.appendChild(seo);
+  var i=0;(function next(){
+    if(i>=scripts.length)return;
+    var o=scripts[i++],s=document.createElement('script');
+    Array.prototype.forEach.call(o.attributes,function(a){s.setAttribute(a.name,a.value)});
+    if(o.src){s.onload=s.onerror=next;document.body.appendChild(s)}
+    else{s.textContent=o.textContent;document.body.appendChild(s);next()}
+  })();
+}
+})();
 </script>
 </body>
 </html>
